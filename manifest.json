@@ -1,0 +1,7 @@
+{
+  "title": "Todoist Link Formatter",
+  "description": "Automatically formats pasted Todoist task URLs into Markdown links with human-readable titles. Supports auto-paste interception and a /Format Todoist Link slash command.",
+  "author": "",
+  "repo": "andyvaal/logseq-todoist-link-formatter",
+  "icon": "icon.svg"
+}

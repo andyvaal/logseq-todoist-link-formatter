@@ -1,0 +1,16 @@
+{
+  "name": "logseq-todoist-link-formatter",
+  "version": "0.1.0",
+  "description": "Logseq plugin: automatically format pasted Todoist task URLs as Markdown links with human-readable titles",
+  "main": "index.html",
+  "scripts": {
+    "test": "node --test test/formatter.test.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "logseq": {
+    "id": "logseq-todoist-link-formatter",
+    "title": "Todoist Link Formatter",
+    "icon": "icon.svg"
+  }
+}
